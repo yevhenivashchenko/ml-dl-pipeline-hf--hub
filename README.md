@@ -7,10 +7,10 @@ The pipeline is built around my core stack (`Python`, `NumPy`, `Pandas`, `Scikit
 ## Project Media & Visuals
 
 ### 1. Multi-Layered Architecture
-![Multi-Layered Architecture](media/architecture_diagram.png)
+![Multi-Layered Architecture](<media/Code_Generated_Image (1).png>)
 
 ### 2. Model Performance Comparison
-![Model Performance Comparison](media/model_comparison.png)
+![Model Performance Comparison](media/Code_Generated_Image.png)
 
 ### 3. Hugging Face Profile & Collection
 ![Hugging Face Profile and Collection](media/huggingfaceYevhenIvashchenkoCollections.jpg)
@@ -31,6 +31,6 @@ The pipeline is built around my core stack (`Python`, `NumPy`, `Pandas`, `Scikit
 * `models/` (`models/registry.py`) — backend availability checks (`NumPy`, `Pandas`, `Scikit-Learn`, `PyTorch`, `TensorFlow`) and model registry
 * `experiments/` (`experiments/run_benchmark.py`) — benchmark execution and experiment summary export
 * `integrations/` (`integrations/hf_sync.py`) — artifact synchronization with Hugging Face Hub via `HF_TOKEN` with safe fallback when offline or without a token
-* `media/` (`media/architecture_diagram.png`, `media/model_comparison.png`, `media/huggingfaceYevhenIvashchenkoCollections.jpg`) — architecture diagram, metric comparison charts, and Hugging Face ecosystem preview
+* `media/` (`media/Code_Generated_Image (1).png`, `media/Code_Generated_Image.png`, `media/huggingfaceYevhenIvashchenkoCollections.jpg`) — architecture diagram, metric comparison charts, and Hugging Face ecosystem preview
 * `reports/` (`reports/experiment_summary.json`, `reports/experiment_summary.md`) — structured evaluation reports
 * Root pipeline modules (`main.py`, `config.py`, `data_pipeline.py`, `models.py`, `metrics.json`) — core execution entry points and baseline metrics (`LogReg (NumPy Fallback)`: ROC-AUC `0.7696`, F1 `0.7736`; `MLP (NumPy Fallback)`: ROC-AUC `0.7499`, F1 `0.7729`)
