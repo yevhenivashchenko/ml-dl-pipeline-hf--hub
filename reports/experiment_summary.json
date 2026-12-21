@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/yevhenivashchenko/ml-dl-pipline-hf--hub",
+  "huggingface_profile": "https://huggingface.co/Yevhenivashchenko",
+  "huggingface_collection": "https://huggingface.co/collections/Yevhenivashchenko/ml-and-dl-data-pipeline-hub",
+  "huggingface_dataset": "https://huggingface.co/datasets/Yevhenivashchenko/tabular-ml-dl-benchmark",
+  "huggingface_model": "https://huggingface.co/Yevhenivashchenko/multi-backend-tabular-classifier",
+  "coddy_base_project": "https://coddy.tech/public/project/GPyEoE26duSzZIAAgOFu",
+  "best_model": "LogReg (NumPy Fallback)",
+  "metrics": {
+    "logreg_numpy_fallback": {
+      "roc_auc": 0.7696,
+      "f1_score": 0.7736
+    },
+    "mlp_numpy_fallback": {
+      "roc_auc": 0.7499,
+      "f1_score": 0.7729
+    }
+  }
+}
