@@ -1,0 +1,62 @@
+{
+  "project": "ML & Deep Learning Data Pipeline Hub",
+  "base_coddy_project": "https://coddy.tech/public/project/GPyEoE26duSzZIAAgOFu",
+  "huggingface_profile": "https://huggingface.co/Yevhenivashchenko",
+  "stack": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Scikit-Learn",
+    "PyTorch",
+    "TensorFlow"
+  ],
+  "environment": {
+    "numpy": true,
+    "pandas": true,
+    "sklearn": false,
+    "pytorch": false,
+    "tensorflow": false,
+    "fallback_mode": "pure_numpy"
+  },
+  "models": {
+    "logreg_numpy_fallback": {
+      "roc_auc": 0.7696,
+      "f1_score": 0.7736
+    },
+    "mlp_numpy_fallback": {
+      "roc_auc": 0.7499,
+      "f1_score": 0.7729
+    }
+  },
+  "best_model": {
+    "name": "LogReg (NumPy Fallback)",
+    "roc_auc": 0.7696,
+    "f1_score": 0.7736
+  },
+  "sample_predictions": [
+    {
+      "feature_a": 12.4,
+      "feature_b": 44.0,
+      "feature_c": 14.2,
+      "feature_d": 1.1,
+      "feature_e": 2.8,
+      "segment": "enterprise",
+      "region": "na",
+      "channel": "referral",
+      "pred_probability": 0.948,
+      "pred_class": 1
+    },
+    {
+      "feature_a": 6.2,
+      "feature_b": 68.5,
+      "feature_c": 2.1,
+      "feature_d": -1.4,
+      "feature_e": 6.4,
+      "segment": "starter",
+      "region": "latam",
+      "channel": "paid_search",
+      "pred_probability": 0.0669,
+      "pred_class": 0
+    }
+  ]
+}
